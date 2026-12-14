@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1b4332" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="遇见枞阳" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/app-icon-192.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/app-icon-192.png" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>" />
+
+    <!--
+      下面这组是「首屏静态兜底」：不执行 JS 的爬虫只能看到这一份。
+      进站以后 src/App.jsx 的 applyPageMeta 会按当前路由改写 title / description / canonical，
+      每个板块因此有自己的标题。改文案请改 src/routes.js，这里只保留首页那一份。
+      description 和 keywords 以前各写了两遍（后一份覆盖前一份），已合并。
+    -->
+    <title>枞阳简介 | 安徽铜陵市枞阳县 — 山水人文，千年古县</title>
+    <meta name="description" content="枞阳简介 —— 安徽省铜陵市枞阳县家乡网站。探索枞阳的自然风景（浮山、白云岩、白荡湖、菜子湖）、文化名人（方苞、刘大櫆、方以智）、乡镇地图与枞阳方言。" />
+    <meta name="keywords" content="枞阳,枞阳简介,枞阳县,铜陵枞阳,安徽枞阳,浮山风景区,白云岩,白荡湖,菜子湖,汉武文化园,方苞,刘大櫆,方以智,桐城派,枞阳方言,枞阳乡镇,枞阳旅游" />
+    <link rel="canonical" href="https://wenwu.online/" />
+
+    <meta property="og:site_name" content="遇见枞阳" />
+    <meta property="og:title" content="枞阳简介 | 安徽铜陵市枞阳县 — 山水人文，千年古县" />
+    <meta property="og:description" content="探索安徽省铜陵市枞阳县的山水、人文、历史与乡镇记忆。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://wenwu.online/" />
+    <meta property="og:image" content="https://wenwu.online/app-icon-512.png" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="preconnect" href="https://fonts.loli.net" crossorigin />
+    <link href="https://fonts.loli.net/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=Ma+Shan+Zheng&family=Zhi+Mang+Xing&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-cream text-ink antialiased">
+    <div id="root"></div>
+    <!--
+      启动自愈：装成 APP（安卓 APP 的 WebView / 添加到主屏）以后没有地址栏也没有刷新按钮，
+      一旦壳子里缓存的页面起不来，用户只能去系统设置里清数据 —— 基本等于这个 APP 废了。
+      所以这段脚本单独写在 index.html 里（不打进主包，主包挂了它照样能跑）：
+      发现分包加载失败、或者加载完还是一片空白，就清掉 SW 和缓存重来一次。
+      用 sessionStorage 记账，自救过一次仍然白就不再刷，避免死循环。
+    -->
+    <script>
+      (function () {
+        var KEY = 'zy-boot-recovered';
+        var busy = false;
+
+        function mounted() {
+          var root = document.getElementById('root');
+          return !!(root && root.childNodes.length);
+        }
+
+        function recover(why) {
+          if (busy || mounted()) return;
+          if (sessionStorage.getItem(KEY)) return; // 刷过一次还是白的，说明不是缓存的锅
+          busy = true;
+          sessionStorage.setItem(KEY, '1');
+          console.warn('[boot] 页面没起来，清缓存重来：' + why);
+          var again = function () { location.reload(); };
+          var jobs = [];
+          try {
+            if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+              jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+                return Promise.all(rs.map(function (r) { return r.unregister(); }));
+              }));
+            }
+            if (window.caches && caches.keys) {
+              jobs.push(caches.keys().then(function (ks) {
+                return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+              }));
+            }
+          } catch (e) { /* 拿不到就直接刷 */ }
+          if (!jobs.length) return again();
+          Promise.all(jobs).then(again, again);
+        }
+
+        // 换版本后最常见的死法：老壳子按老文件名取分包，取不到
+        window.addEventListener('error', function (e) {
+          var t = e.target;
+          if (!t || t === window) return;
+          var url = t.src || t.href || '';
+          if (url.indexOf('/assets/') !== -1) recover('资源加载失败 ' + url);
+        }, true);
+
+        // 兜底：资源都加载完了，页面却还是空的
+        window.addEventListener('load', function () {
+          setTimeout(function () {
+            if (mounted()) sessionStorage.removeItem(KEY);
+          }, 3000);
+          setTimeout(function () {
+            if (!mounted()) recover('加载完成但没渲染');
+          }, 15000);
+        });
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

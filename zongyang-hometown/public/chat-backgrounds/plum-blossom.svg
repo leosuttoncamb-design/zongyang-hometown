@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="snow-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0f4ff"/>
+      <stop offset="60%" stop-color="#e8edf8"/>
+      <stop offset="100%" stop-color="#dde4f0"/>
+    </linearGradient>
+    <radialGradient id="blossom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fecdd3"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </radialGradient>
+    <radialGradient id="blossom2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde8ef"/>
+      <stop offset="100%" stop-color="#fda4af"/>
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="600" fill="url(#snow-sky)"/>
+  <!-- Distant snow-covered hills -->
+  <path d="M0 350 Q150 290 300 330 Q450 370 600 310 Q700 270 800 320 L800 600 L0 600 Z" fill="white" opacity="0.7"/>
+  <path d="M0 380 Q100 340 250 370 Q400 400 550 355 Q680 320 800 360 L800 600 L0 600 Z" fill="#f8fafc" opacity="0.65"/>
+  <!-- Snow on ground -->
+  <rect x="0" y="500" width="800" height="100" fill="white" opacity="0.85"/>
+  <path d="M0 500 Q200 488 400 498 Q600 508 800 495 L800 520 L0 520 Z" fill="white" opacity="0.9"/>
+  <!-- Main trunk (large) -->
+  <path d="M120 600 Q125 480 140 400 Q150 350 170 300 Q185 255 200 220" fill="none" stroke="#78350f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M120 600 Q125 480 140 400 Q150 350 170 300 Q185 255 200 220" fill="none" stroke="#92400e" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+  <!-- Main branches -->
+  <path d="M155 380 Q210 340 270 310 Q330 280 380 260" fill="none" stroke="#78350f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M175 330 Q230 280 280 250" fill="none" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M190 300 Q240 260 270 230" fill="none" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 220 Q250 190 300 175 Q350 160 400 170" fill="none" stroke="#78350f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200 220 Q160 180 130 155 Q100 130 80 110" fill="none" stroke="#78350f" stroke-width="7" stroke-linecap="round"/>
+  <!-- Sub branches -->
+  <path d="M270 310 Q300 270 310 240" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M330 280 Q345 250 340 220" fill="none" stroke="#78350f" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M300 175 Q320 145 340 130" fill="none" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M350 160 Q380 130 400 120 Q430 105 460 110" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 155 Q110 125 100 100" fill="none" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M80 110 Q60 85 50 65 Q40 45 45 30" fill="none" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+  <!-- Fine twigs -->
+  <path d="M310 240 Q320 220 315 205" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M340 130 Q360 115 370 100" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M460 110 Q480 95 490 80" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M460 110 Q490 115 510 125" fill="none" stroke="#92400e" stroke-width="2"/>
+  <path d="M400 120 Q410 100 415 85" fill="none" stroke="#78350f" stroke-width="2.5"/>
+  <path d="M100 100 Q85 82 75 68" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  <path d="M100 100 Q115 85 125 75" fill="none" stroke="#92400e" stroke-width="2.5"/>
+  <!-- Snow on branches -->
+  <path d="M270 310 Q300 270 310 240" fill="none" stroke="white" stroke-width="1.5" stroke-dasharray="8 4" opacity="0.7"/>
+  <path d="M200 220 Q250 190 300 175 Q350 160 400 170" fill="none" stroke="white" stroke-width="1.2" stroke-dasharray="10 5" opacity="0.6"/>
+
+  <!-- Plum blossoms - scattered throughout -->
+  <!-- Group at top left (on thin branch) -->
+  <g transform="translate(50 65)">
+    <circle cx="0" cy="0" r="12" fill="url(#blossom)" opacity="0.92"/>
+    <circle cx="0" cy="0" r="4" fill="#fef9c3"/>
+    <circle cx="-8" cy="-4" r="11" fill="url(#blossom2)" opacity="0.88"/>
+    <circle cx="-8" cy="-4" r="3.5" fill="#fef9c3"/>
+    <circle cx="10" cy="-6" r="10" fill="url(#blossom)" opacity="0.85"/>
+    <circle cx="10" cy="-6" r="3" fill="#fef9c3"/>
+  </g>
+  <!-- Group at main upper right branch -->
+  <g transform="translate(310 230)">
+    <circle cx="0" cy="0" r="11" fill="url(#blossom2)" opacity="0.9"/>
+    <circle cx="0" cy="0" r="3.5" fill="#fef9c3"/>
+    <circle cx="-9" cy="-3" r="12" fill="url(#blossom)" opacity="0.88"/>
+    <circle cx="-9" cy="-3" r="4" fill="#fef9c3"/>
+    <circle cx="8" cy="-8" r="10" fill="url(#blossom2)" opacity="0.85"/>
+  </g>
+  <!-- Group at far right branch tip -->
+  <g transform="translate(490 80)">
+    <circle cx="0" cy="0" r="11" fill="url(#blossom)" opacity="0.9"/>
+    <circle cx="0" cy="0" r="3.5" fill="#fef9c3"/>
+    <circle cx="-10" cy="-2" r="10" fill="url(#blossom2)" opacity="0.85"/>
+    <circle cx="8" cy="-5" r="9" fill="url(#blossom)" opacity="0.8"/>
+    <circle cx="8" cy="-5" r="3" fill="#fef9c3"/>
+  </g>
+  <!-- Group on left side branch -->
+  <g transform="translate(130 155)">
+    <circle cx="0" cy="0" r="13" fill="url(#blossom)" opacity="0.92"/>
+    <circle cx="0" cy="0" r="4.5" fill="#fef9c3"/>
+    <circle cx="-10" cy="-5" r="11" fill="url(#blossom2)" opacity="0.88"/>
+    <circle cx="-10" cy="-5" r="3.5" fill="#fef9c3"/>
+    <circle cx="11" cy="-3" r="10" fill="url(#blossom)" opacity="0.85"/>
+    <circle cx="-5" cy="10" r="9" fill="url(#blossom2)" opacity="0.8"/>
+  </g>
+  <!-- Branch at 350,160 -->
+  <g transform="translate(350 145)">
+    <circle cx="0" cy="0" r="11" fill="url(#blossom2)" opacity="0.9"/>
+    <circle cx="0" cy="0" r="3.5" fill="#fef9c3"/>
+    <circle cx="-9" cy="-5" r="10" fill="url(#blossom)" opacity="0.85"/>
+    <circle cx="9" cy="-3" r="11" fill="url(#blossom2)" opacity="0.88"/>
+    <circle cx="9" cy="-3" r="3.5" fill="#fef9c3"/>
+  </g>
+  <!-- Buds along branch 200-400 -->
+  <circle cx="250" cy="188" r="8" fill="url(#blossom2)" opacity="0.88"/>
+  <circle cx="250" cy="188" r="2.5" fill="#fef9c3"/>
+  <circle cx="280" cy="178" r="9" fill="url(#blossom)" opacity="0.85"/>
+  <circle cx="400" cy="170" r="10" fill="url(#blossom2)" opacity="0.88"/>
+  <circle cx="400" cy="170" r="3" fill="#fef9c3"/>
+  <!-- Scattered falling petals -->
+  <ellipse cx="200" cy="420" rx="5" ry="8" fill="#fda4af" opacity="0.7" transform="rotate(25 200 420)"/>
+  <ellipse cx="350" cy="380" rx="4" ry="7" fill="#fecdd3" opacity="0.65" transform="rotate(-15 350 380)"/>
+  <ellipse cx="450" cy="440" rx="4" ry="6" fill="#fda4af" opacity="0.6" transform="rotate(40 450 440)"/>
+  <ellipse cx="600" cy="400" rx="5" ry="8" fill="#fecdd3" opacity="0.65" transform="rotate(-30 600 400)"/>
+  <ellipse cx="700" cy="350" rx="4" ry="7" fill="#fda4af" opacity="0.6" transform="rotate(20 700 350)"/>
+  <ellipse cx="500" cy="300" rx="3" ry="6" fill="#fecdd3" opacity="0.55" transform="rotate(-10 500 300)"/>
+  <!-- Snow falling dots -->
+  <circle cx="320" cy="150" r="2.5" fill="white" opacity="0.8"/>
+  <circle cx="480" cy="200" r="2" fill="white" opacity="0.75"/>
+  <circle cx="600" cy="180" r="3" fill="white" opacity="0.7"/>
+  <circle cx="700" cy="250" r="2" fill="white" opacity="0.7"/>
+  <circle cx="150" cy="250" r="2.5" fill="white" opacity="0.75"/>
+  <circle cx="550" cy="380" r="2" fill="white" opacity="0.65"/>
+  <circle cx="650" cy="320" r="2.5" fill="white" opacity="0.7"/>
+  <!-- Distant plum tree (right side) -->
+  <path d="M680 600 Q685 520 695 450 Q700 410 710 380" fill="none" stroke="#92400e" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+  <path d="M695 450 Q730 420 760 405" fill="none" stroke="#78350f" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M710 380 Q740 355 765 345" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="765" cy="340" r="9" fill="url(#blossom)" opacity="0.7"/>
+  <circle cx="750" cy="350" r="8" fill="url(#blossom2)" opacity="0.65"/>
+  <circle cx="758" cy="330" r="7" fill="url(#blossom)" opacity="0.65"/>
+</svg>

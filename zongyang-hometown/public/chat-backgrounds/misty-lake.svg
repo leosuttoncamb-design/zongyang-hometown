@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="misty-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="40%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="misty-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <filter id="blur1">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="blur2">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+  <!-- Sky -->
+  <rect width="800" height="600" fill="url(#misty-sky)"/>
+  <!-- Distant misty mountains (very blurred / faint) -->
+  <ellipse cx="200" cy="260" rx="200" ry="90" fill="#94a3b8" opacity="0.18" filter="url(#blur2)"/>
+  <ellipse cx="600" cy="280" rx="250" ry="80" fill="#94a3b8" opacity="0.15" filter="url(#blur2)"/>
+  <ellipse cx="400" cy="240" rx="180" ry="75" fill="#64748b" opacity="0.12" filter="url(#blur2)"/>
+  <!-- Mist bands -->
+  <rect x="0" y="300" width="800" height="40" fill="white" opacity="0.45" filter="url(#blur1)"/>
+  <rect x="0" y="330" width="800" height="30" fill="white" opacity="0.35" filter="url(#blur1)"/>
+  <!-- Lake / water -->
+  <rect x="0" y="340" width="800" height="260" fill="url(#misty-water)"/>
+  <!-- Water reflections (blurry mountains) -->
+  <ellipse cx="200" cy="420" rx="200" ry="50" fill="#60a5fa" opacity="0.15" filter="url(#blur2)"/>
+  <ellipse cx="600" cy="430" rx="250" ry="45" fill="#60a5fa" stroke="none" opacity="0.12" filter="url(#blur2)"/>
+  <!-- Calm water lines -->
+  <line x1="0" y1="360" x2="800" y2="362" stroke="#93c5fd" stroke-width="0.8" opacity="0.35"/>
+  <line x1="0" y1="380" x2="800" y2="383" stroke="#7dd3fc" stroke-width="0.6" opacity="0.3"/>
+  <line x1="0" y1="410" x2="800" y2="414" stroke="#93c5fd" stroke-width="0.7" opacity="0.28"/>
+  <line x1="0" y1="450" x2="800" y2="454" stroke="#7dd3fc" stroke-width="0.6" opacity="0.25"/>
+  <!-- Boat silhouette far -->
+  <path d="M340 370 Q380 366 420 370 L415 382 Q380 386 345 382 Z" fill="#1e3a5f" opacity="0.55"/>
+  <line x1="380" y1="355" x2="382" y2="370" stroke="#1e3a5f" stroke-width="2" opacity="0.5"/>
+  <path d="M370 358 L382 355 L382 362 Z" fill="#f8fafc" opacity="0.5"/>
+  <!-- Boat reflection -->
+  <path d="M340 382 Q380 386 420 382 L418 394 Q380 398 342 394 Z" fill="#3b82f6" opacity="0.18"/>
+  <!-- Fisherman boat near -->
+  <path d="M80 400 Q130 394 175 400 L170 416 Q130 422 85 416 Z" fill="#1e3a5f" opacity="0.6"/>
+  <line x1="120" y1="383" x2="122" y2="400" stroke="#1e3a5f" stroke-width="3" opacity="0.55"/>
+  <!-- Man silhouette -->
+  <circle cx="118" cy="379" r="5" fill="#0f172a" opacity="0.5"/>
+  <line x1="118" y1="384" x2="118" y2="396" stroke="#0f172a" stroke-width="2.5" opacity="0.5"/>
+  <!-- Fishing rod -->
+  <line x1="118" y1="388" x2="145" y2="372" stroke="#334155" stroke-width="1.5" opacity="0.55"/>
+  <line x1="145" y1="372" x2="148" y2="392" stroke="#334155" stroke-width="0.8" opacity="0.4"/>
+  <!-- Reed silhouettes -->
+  <line x1="580" y1="290" x2="578" y2="400" stroke="#334155" stroke-width="2.5" opacity="0.45"/>
+  <ellipse cx="578" cy="292" rx="6" ry="20" fill="#475569" opacity="0.5"/>
+  <line x1="600" y1="300" x2="598" y2="400" stroke="#334155" stroke-width="2" opacity="0.4"/>
+  <ellipse cx="598" cy="302" rx="5" ry="16" fill="#475569" opacity="0.45"/>
+  <line x1="620" y1="295" x2="618" y2="400" stroke="#334155" stroke-width="2.5" opacity="0.42"/>
+  <ellipse cx="618" cy="297" rx="6" ry="18" fill="#475569" opacity="0.48"/>
+  <!-- Left reeds -->
+  <line x1="40" y1="305" x2="38" y2="400" stroke="#334155" stroke-width="2" opacity="0.4"/>
+  <ellipse cx="38" cy="307" rx="5" ry="17" fill="#475569" opacity="0.45"/>
+  <line x1="60" y1="310" x2="58" y2="400" stroke="#334155" stroke-width="2.5" opacity="0.42"/>
+  <ellipse cx="58" cy="312" rx="6" ry="19" fill="#475569" opacity="0.47"/>
+  <!-- Mist overlay -->
+  <rect x="0" y="330" width="800" height="60" fill="white" opacity="0.2"/>
+  <rect x="0" y="490" width="800" height="110" fill="white" opacity="0.08"/>
+  <!-- Heron (far right) -->
+  <line x1="720" y1="340" x2="720" y2="365" stroke="#1e3a5f" stroke-width="2" opacity="0.45"/>
+  <path d="M714 348 Q720 343 726 348" fill="none" stroke="#1e3a5f" stroke-width="2" opacity="0.45"/>
+  <circle cx="720" cy="338" r="3" fill="#1e3a5f" opacity="0.45"/>
+  <path d="M720 335 L726 330" stroke="#1e3a5f" stroke-width="1.5" opacity="0.45"/>
+</svg>

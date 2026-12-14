@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-08-28T17:00:03.751Z",
+  "note": "由 scripts/generate-seo.js 生成，勿手改。server.js 用它判断路径是否存在。",
+  "paths": [
+    "/",
+    "/admin",
+    "/chat",
+    "/clans",
+    "/culture",
+    "/dialect",
+    "/dialect/char",
+    "/dialect/sound",
+    "/discover",
+    "/download",
+    "/food",
+    "/heritage",
+    "/map",
+    "/personality",
+    "/privacy",
+    "/scenery",
+    "/shiqu",
+    "/terms"
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 和网站同一套配色：米色底、墨绿主色 -->
+    <color name="app_bg">#f5f0e8</color>
+    <color name="brand_dark">#1b4332</color>
+</resources>

@@ -1,0 +1,4071 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.501003,
+          30.887818
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇雨亭居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "雨亭居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.512984,
+          30.889404
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇范潭居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "范潭居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.516377,
+          30.897149
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇左山居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "左山居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.395513,
+          30.863461
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇黄山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "黄山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.499556,
+          30.902366
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇官塘村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "官塘村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.503141,
+          30.880009
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇中义村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "中义村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.50771,
+          30.871916
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇左岗村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "左岗村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.526901,
+          30.845214
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇孙岗村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "孙岗村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.547792,
+          30.858187
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇横山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "横山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.343666,
+          30.967704
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇新庄村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "新庄村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.43407,
+          30.857913
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇方正村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "方正村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.465277,
+          30.875002
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇谋道村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "谋道村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.458274,
+          30.88199
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇合龙村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "合龙村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.438913,
+          30.826758
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇利华村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "利华村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.421932,
+          30.869427
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇山水村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "山水村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.427571,
+          30.840537
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇育才村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "育才村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.452062,
+          30.82828
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇少丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "少丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.458887,
+          30.862355
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇联丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "联丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.452741,
+          30.854924
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇周岗村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "周岗村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.469804,
+          30.849154
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇新华村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "新华村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.49949,
+          30.895892
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇横埠村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "横埠村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.483896,
+          30.862649
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县横埠镇龙山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "横埠镇",
+        "cun": "龙山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.344619,
+          30.867618
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县项铺镇项金村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "项铺镇",
+        "cun": "项金村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.34044,
+          30.891982
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县项铺镇龙虎村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "项铺镇",
+        "cun": "龙虎村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.326759,
+          30.900252
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县项铺镇柳西村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "项铺镇",
+        "cun": "柳西村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.32606,
+          30.869387
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县项铺镇白石村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "项铺镇",
+        "cun": "白石村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.306588,
+          30.882575
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县项铺镇边山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "项铺镇",
+        "cun": "边山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.299575,
+          30.897264
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县项铺镇石溪村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "项铺镇",
+        "cun": "石溪村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.227988,
+          30.979245
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇钱桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "钱桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.200967,
+          31.044761
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇兴旺村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "兴旺村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.204064,
+          31.021013
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇新埠村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "新埠村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.19057,
+          30.882631
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇朝阳村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "朝阳村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.256245,
+          30.998832
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇洪湾村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "洪湾村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.271674,
+          30.961123
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇高丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "高丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.181978,
+          30.728581
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇宣庄村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "宣庄村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.251502,
+          30.965736
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇石马村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "石马村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.208868,
+          30.989206
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇马塘村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "马塘村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.210559,
+          30.95831
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇大塘村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "大塘村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.230972,
+          30.943639
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱桥镇邹姚村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱桥镇",
+        "cun": "邹姚村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.138735,
+          30.996467
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇麒麟村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "麒麟村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.108708,
+          30.991098
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇泊塘村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "泊塘村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.11426,
+          30.967093
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇梅花村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "梅花村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.165342,
+          30.978776
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇石婆村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "石婆村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.155007,
+          30.997577
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇新安村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "新安村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.153192,
+          31.055029
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇阳和村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "阳和村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.173768,
+          31.069046
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县麒麟镇岱鳌村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "麒麟镇",
+        "cun": "岱鳌村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.189302,
+          30.898299
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇义津社区居民委员会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "义津社区居民委员会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.139266,
+          30.93816
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇杨湾社区居民委员会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "杨湾社区居民委员会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.190013,
+          30.924852
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇牛集村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "牛集村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.193346,
+          30.899789
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇义津村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "义津村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.207983,
+          30.86464
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇塔桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "塔桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.214001,
+          30.883786
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇义东村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "义东村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.176987,
+          30.894062
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇北圣村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "北圣村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.213005,
+          30.932639
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇姚王村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "姚王村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.167792,
+          30.951781
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇高升村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "高升村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.162308,
+          30.928756
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇朱公村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "朱公村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.157034,
+          30.90382
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇增丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "增丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.140792,
+          30.935415
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇菁华村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "菁华村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.118659,
+          30.877573
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇先让村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "先让村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.109269,
+          30.919662
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇双兴村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "双兴村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.124064,
+          30.942289
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县义津镇胜利村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "义津镇",
+        "cun": "胜利村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.271625,
+          30.921184
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县浮山镇浮渡村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "浮山镇",
+        "cun": "浮渡村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.221258,
+          30.912159
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县浮山镇太平村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "浮山镇",
+        "cun": "太平村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.24406,
+          30.918397
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县浮山镇向阳村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "浮山镇",
+        "cun": "向阳村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.243837,
+          30.888523
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县浮山镇女儿桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "浮山镇",
+        "cun": "女儿桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.281655,
+          30.915734
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县浮山镇浮山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "浮山镇",
+        "cun": "浮山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.251567,
+          30.837294
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇会宫社区居民委员会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "会宫社区居民委员会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.249518,
+          30.840066
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇会宫村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "会宫村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.287303,
+          30.823716
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇栏桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "栏桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.247635,
+          30.820735
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇毕山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "毕山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.265193,
+          30.85334
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇庆华村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "庆华村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.249719,
+          30.822231
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇建设村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "建设村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.239397,
+          30.869751
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇老桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "老桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.308682,
+          30.824198
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇拔茅村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "拔茅村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.249719,
+          30.822231
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇城山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "城山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.249719,
+          30.822231
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇安凤村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "安凤村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.322261,
+          30.827887
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇晓春村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "晓春村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.245423,
+          30.851565
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县会宫镇光裕村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "会宫镇",
+        "cun": "光裕村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.22576,
+          30.781515
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇官桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "官桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.212862,
+          30.803734
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇向东村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "向东村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.166399,
+          30.761942
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇岱冲村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "岱冲村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.18884,
+          30.792784
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇官山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "官山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.218324,
+          30.779296
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇继光村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "继光村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.250179,
+          30.766321
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇黄华村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "黄华村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.260133,
+          30.785373
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇祖农村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "祖农村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.266915,
+          30.778959
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇龙桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "龙桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.303343,
+          30.775554
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇宋马村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "宋马村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.299112,
+          30.790108
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇陆岗村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "陆岗村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.305318,
+          30.80414
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县官埠桥镇团山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "官埠桥镇",
+        "cun": "团山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.446616,
+          30.931879
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇钱铺村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "钱铺村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.49671,
+          30.983907
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇鹿狮村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "鹿狮村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.484054,
+          30.986056
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇井边村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "井边村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.457862,
+          30.973533
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇虎栈村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "虎栈村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.478205,
+          30.948906
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇将军村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "将军村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.509155,
+          30.846242
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇黄岗村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "黄岗村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.446616,
+          30.931879
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇长山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "长山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.464335,
+          30.9102
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇黄冲村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "黄冲村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.44781,
+          30.931969
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县钱铺镇南岭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "钱铺镇",
+        "cun": "南岭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.390827,
+          30.867491
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇杨市村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "杨市村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.397424,
+          30.882133
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇长溪村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "长溪村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.388288,
+          30.894444
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇云岭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "云岭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.380943,
+          30.855217
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇枫冲村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "枫冲村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.364359,
+          30.850658
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇金渡村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "金渡村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.309685,
+          30.81587
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇金山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "金山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.38765,
+          30.836594
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇龙口村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "龙口村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.426397,
+          30.902219
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇桃山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "桃山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.41006,
+          30.901621
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇向荣村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "向荣村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.408422,
+          30.856923
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇星河村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "星河村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.363599,
+          30.88779
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇秀山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "秀山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.397424,
+          30.882133
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县金社镇鳌山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "金社镇",
+        "cun": "鳌山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.306899,
+          30.951861
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇公塥居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "公塥居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.306899,
+          30.951861
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇公塥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "公塥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.307274,
+          30.988674
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇古楼村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "古楼村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.300214,
+          30.973816
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇龙城村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "龙城村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.309773,
+          30.942741
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇桂元村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "桂元村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.314922,
+          30.920743
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇山河村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "山河村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.340973,
+          30.938512
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇小岭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "小岭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.229405,
+          30.970112
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇龙井村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "龙井村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.350526,
+          30.957219
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白柳镇旸岭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白柳镇",
+        "cun": "旸岭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.148231,
+          30.811306
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇雨坛村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "雨坛村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.212976,
+          30.832542
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇云龙村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "云龙村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.168109,
+          30.835924
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇高甸村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "高甸村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.178901,
+          30.854518
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇双丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "双丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.158325,
+          30.840774
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇合响村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "合响村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.177359,
+          30.829857
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇新塘村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "新塘村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.146966,
+          30.820288
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇新民村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "新民村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.135089,
+          30.781844
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇先锋村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "先锋村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.159532,
+          30.79137
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇查岭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "查岭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.139845,
+          30.754488
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县雨坛镇高峰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "雨坛镇",
+        "cun": "高峰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.205105,
+          30.696229
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇新华居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "新华居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.213078,
+          30.69783
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇建设居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "建设居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.207018,
+          30.703262
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇光明居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "光明居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.220408,
+          30.702898
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇莲花湖居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "莲花湖居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.200718,
+          30.696065
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇胜利居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "胜利居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.202663,
+          30.703163
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇前进居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "前进居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.213721,
+          30.703158
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇湖滨居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "湖滨居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.232724,
+          30.698053
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇下枞阳居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "下枞阳居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.218576,
+          30.711568
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇石岭居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "石岭居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.252434,
+          30.696839
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇蒲洲居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "蒲洲居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.232951,
+          30.71952
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇老庄居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "老庄居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.318802,
+          30.710478
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇石矶头居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "石矶头居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.238233,
+          30.712385
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇旗山居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "旗山居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.165607,
+          30.71523
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇小缸窑居民委员会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "小缸窑居民委员会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.200893,
+          30.730355
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇连城村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "连城村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.22234,
+          30.716698
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇沿河村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "沿河村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.306592,
+          30.69865
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇展望村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "展望村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.259955,
+          30.677461
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇双龙村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "双龙村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.286749,
+          30.691707
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇戚矶村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "戚矶村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.31092,
+          30.744824
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇郭桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "郭桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.287573,
+          30.738502
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇大青山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "大青山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.296331,
+          30.711102
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇五一村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "五一村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.219962,
+          30.831931
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇古塘村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "古塘村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.270266,
+          30.744083
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇青龙村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "青龙村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.236577,
+          30.726832
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇长安村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "长安村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.280459,
+          30.68671
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇长河村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "长河村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.233785,
+          30.667408
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇庆丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "庆丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.539579,
+          30.844046
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇新丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "新丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.205065,
+          30.67097
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇江头村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "江头村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.229371,
+          30.684282
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳镇中南村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳镇",
+        "cun": "中南村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386311,
+          30.736665
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇护国居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "护国居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.369619,
+          30.738314
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇大港村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "大港村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇万桥村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "万桥村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.360156,
+          30.774538
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇巢山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "巢山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇桃花村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "桃花村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇破罡村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "破罡村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇周山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "周山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.401056,
+          30.735531
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇白荡湖村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "白荡湖村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.379553,
+          30.800826
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇欧山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "欧山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇新开村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "新开村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.412296,
+          30.703207
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇凤仪村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "凤仪村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇红旗村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "红旗村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386051,
+          30.727398
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县欧山镇红巾村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "欧山镇",
+        "cun": "红巾村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.205105,
+          30.696229
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇新华居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "新华居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.481356,
+          30.803555
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇造福居委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "造福居委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.495925,
+          30.8087
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇跃进村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "跃进村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.40185,
+          30.899002
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇大新村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "大新村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.48623,
+          30.814732
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇肇丰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "肇丰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.504978,
+          30.814198
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇莲花村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "莲花村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.530271,
+          30.808376
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇江庄村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "江庄村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.510645,
+          30.805597
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇官峰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "官峰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.539077,
+          30.798863
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇勤俭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "勤俭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.510228,
+          30.788581
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇新风村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "新风村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.482143,
+          30.782834
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇先进村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "先进村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.502751,
+          30.77792
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇陈公村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "陈公村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.541138,
+          30.777345
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇明星村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "明星村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.446214,
+          30.73527
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇龙潭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "龙潭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.557989,
+          30.76598
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇江厂村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "江厂村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.536388,
+          30.770822
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇南旺村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "南旺村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.513404,
+          30.757013
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇一心村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "一心村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.509164,
+          30.763773
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇桂坝村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "桂坝村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.485021,
+          30.768941
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇龙堤村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "龙堤村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.420206,
+          30.761245
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇共义村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "共义村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.434708,
+          30.770796
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇红星村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "红星村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.489239,
+          30.803031
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇中心村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "中心村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.489239,
+          30.803031
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇农庄村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "农庄村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.461818,
+          30.785404
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇黄仪村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "黄仪村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.449539,
+          30.803193
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇民胜村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "民胜村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.443009,
+          30.797289
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇彭山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "彭山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.422166,
+          30.785243
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇田间村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "田间村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.423384,
+          30.786353
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇后湖村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "后湖村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.408078,
+          30.773926
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇新河村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "新河村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.477205,
+          30.741314
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇长沙村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "长沙村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.491322,
+          30.741366
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇木排村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "木排村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.461416,
+          30.739613
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县汤沟镇新农村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "汤沟镇",
+        "cun": "新农村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.392079,
+          30.930781
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡岩前村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "岩前村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.371184,
+          30.940895
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡大岭村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "大岭村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.379855,
+          30.940315
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡东山村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "东山村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.414252,
+          30.92646
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡黄石村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "黄石村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.369135,
+          30.918857
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡柳峰村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "柳峰村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.385426,
+          30.916101
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡孙畈村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "孙畈村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.386643,
+          30.95436
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡小街村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "小街村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.416365,
+          30.96752
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县白梅乡翼青村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "白梅乡",
+        "cun": "翼青村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.190231,
+          30.733064
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳经济开发区连湖村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳经济开发区",
+        "cun": "连湖村委会"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.240081,
+          30.744111
+        ]
+      },
+      "properties": {
+        "fullname": "安徽省铜陵市枞阳县枞阳经济开发区新楼村委会",
+        "cuncode": "340722000000",
+        "sheng": "安徽省",
+        "shi": "铜陵市",
+        "xian": "枞阳县",
+        "xiang": "枞阳经济开发区",
+        "cun": "新楼村委会"
+      }
+    }
+  ]
+}

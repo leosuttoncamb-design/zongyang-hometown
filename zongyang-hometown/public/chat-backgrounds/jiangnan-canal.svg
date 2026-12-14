@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="ripple" x="0" y="0" width="60" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 6 Q15 2 30 6 Q45 10 60 6" fill="none" stroke="#0ea5e9" stroke-width="0.7" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <!-- Sky -->
+  <rect width="800" height="600" fill="url(#sky2)"/>
+  <!-- Distant mist -->
+  <rect x="0" y="250" width="800" height="50" fill="white" opacity="0.25"/>
+  <!-- Background buildings (left bank) -->
+  <rect x="0" y="200" width="120" height="200" fill="#f8fafc" opacity="0.9"/>
+  <rect x="0" y="195" width="120" height="12" fill="#64748b" opacity="0.7"/>
+  <rect x="120" y="220" width="100" height="180" fill="#f1f5f9" opacity="0.85"/>
+  <rect x="120" y="215" width="100" height="12" fill="#475569" opacity="0.7"/>
+  <rect x="220" y="210" width="80" height="190" fill="#f8fafc" opacity="0.9"/>
+  <rect x="220" y="205" width="80" height="12" fill="#64748b" opacity="0.7"/>
+  <!-- Windows left bank -->
+  <rect x="20" y="230" width="18" height="14" fill="#bae6fd" opacity="0.7" rx="1"/>
+  <rect x="50" y="230" width="18" height="14" fill="#bae6fd" opacity="0.7" rx="1"/>
+  <rect x="80" y="230" width="18" height="14" fill="#bae6fd" opacity="0.7" rx="1"/>
+  <rect x="20" y="260" width="18" height="14" fill="#bae6fd" opacity="0.6" rx="1"/>
+  <rect x="50" y="260" width="18" height="14" fill="#e0f2fe" opacity="0.6" rx="1"/>
+  <rect x="140" y="245" width="20" height="15" fill="#bae6fd" opacity="0.7" rx="1"/>
+  <rect x="170" y="245" width="20" height="15" fill="#e0f2fe" opacity="0.6" rx="1"/>
+  <!-- Background buildings (right bank) -->
+  <rect x="560" y="205" width="110" height="195" fill="#f8fafc" opacity="0.88"/>
+  <rect x="560" y="200" width="110" height="12" fill="#64748b" opacity="0.7"/>
+  <rect x="670" y="215" width="130" height="185" fill="#f1f5f9" opacity="0.85"/>
+  <rect x="670" y="210" width="130" height="12" fill="#475569" opacity="0.7"/>
+  <!-- Windows right bank -->
+  <rect x="580" y="235" width="18" height="14" fill="#bae6fd" opacity="0.7" rx="1"/>
+  <rect x="610" y="235" width="18" height="14" fill="#e0f2fe" opacity="0.6" rx="1"/>
+  <rect x="640" y="235" width="18" height="14" fill="#bae6fd" opacity="0.65" rx="1"/>
+  <rect x="690" y="240" width="18" height="14" fill="#bae6fd" opacity="0.7" rx="1"/>
+  <rect x="720" y="240" width="18" height="14" fill="#e0f2fe" opacity="0.6" rx="1"/>
+  <!-- Canal / water -->
+  <rect x="0" y="380" width="800" height="220" fill="url(#water)"/>
+  <rect x="0" y="380" width="800" height="220" fill="url(#ripple)"/>
+  <!-- Reflections in water -->
+  <rect x="30" y="390" width="6" height="60" fill="white" opacity="0.15" rx="3"/>
+  <rect x="155" y="385" width="5" height="80" fill="white" opacity="0.12" rx="3"/>
+  <rect x="590" y="388" width="6" height="70" fill="white" opacity="0.13" rx="3"/>
+  <rect x="700" y="382" width="5" height="90" fill="white" opacity="0.12" rx="3"/>
+  <!-- Bridge arch 1 -->
+  <path d="M250 380 Q320 310 390 380" fill="none" stroke="#94a3b8" stroke-width="22" opacity="0.9"/>
+  <path d="M250 380 Q320 310 390 380" fill="none" stroke="#e2e8f0" stroke-width="16" opacity="0.85"/>
+  <rect x="238" y="370" width="24" height="40" fill="#94a3b8" opacity="0.9"/>
+  <rect x="378" y="370" width="24" height="40" fill="#94a3b8" opacity="0.9"/>
+  <!-- Bridge railing -->
+  <line x1="258" y1="370" x2="382" y2="370" stroke="#cbd5e1" stroke-width="3" opacity="0.8"/>
+  <line x1="268" y1="370" x2="268" y2="380" stroke="#cbd5e1" stroke-width="2" opacity="0.7"/>
+  <line x1="290" y1="370" x2="290" y2="380" stroke="#cbd5e1" stroke-width="2" opacity="0.7"/>
+  <line x1="312" y1="370" x2="312" y2="380" stroke="#cbd5e1" stroke-width="2" opacity="0.7"/>
+  <line x1="334" y1="370" x2="334" y2="380" stroke="#cbd5e1" stroke-width="2" opacity="0.7"/>
+  <line x1="356" y1="370" x2="356" y2="380" stroke="#cbd5e1" stroke-width="2" opacity="0.7"/>
+  <!-- Willow trees -->
+  <rect x="440" y="280" width="7" height="105" fill="#78350f" opacity="0.7"/>
+  <ellipse cx="444" cy="285" rx="18" ry="12" fill="#4ade80" opacity="0.65"/>
+  <path d="M438 290 Q428 320 415 350" fill="none" stroke="#4ade80" stroke-width="2" opacity="0.6"/>
+  <path d="M444 288 Q450 325 448 360" fill="none" stroke="#16a34a" stroke-width="2" opacity="0.55"/>
+  <path d="M450 292 Q462 322 470 355" fill="none" stroke="#4ade80" stroke-width="2" opacity="0.6"/>
+  <path d="M436 295 Q422 330 408 362" fill="none" stroke="#86efac" stroke-width="1.5" opacity="0.5"/>
+  <!-- Second willow -->
+  <rect x="110" y="290" width="6" height="95" fill="#78350f" opacity="0.65"/>
+  <ellipse cx="113" cy="294" rx="16" ry="11" fill="#4ade80" opacity="0.6"/>
+  <path d="M108 298 Q98 328 90 355" fill="none" stroke="#4ade80" stroke-width="1.8" opacity="0.55"/>
+  <path d="M113 296 Q118 330 116 358" fill="none" stroke="#16a34a" stroke-width="1.8" opacity="0.5"/>
+  <!-- Boat -->
+  <path d="M490 420 Q530 415 570 420 L565 440 Q530 445 495 440 Z" fill="#92400e" opacity="0.75"/>
+  <rect x="515" y="400" width="4" height="20" fill="#78350f" opacity="0.7"/>
+  <path d="M505 400 Q519 390 535 400" fill="none" stroke="#e2e8f0" stroke-width="1.5" opacity="0.8"/>
+  <!-- Lantern on pole -->
+  <rect x="310" y="300" width="4" height="70" fill="#94a3b8" opacity="0.6"/>
+  <ellipse cx="312" cy="300" rx="8" ry="12" fill="#fbbf24" opacity="0.7"/>
+  <!-- Mist layer -->
+  <rect x="0" y="350" width="800" height="35" fill="white" opacity="0.18"/>
+</svg>

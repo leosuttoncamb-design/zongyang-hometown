@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff8ea"/>
+      <stop offset="0.55" stop-color="#e7f4ed"/>
+      <stop offset="1" stop-color="#b9ddd5"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <path d="M0 455 C170 390 270 460 420 410 C590 355 715 445 870 390 C1020 340 1110 385 1200 350 L1200 800 L0 800 Z" fill="#83beb4" opacity=".48"/>
+  <g opacity=".72" filter="url(#soft)">
+    <path d="M70 460 L210 335 L345 460 Z" fill="#152033"/>
+    <path d="M205 455 L335 350 L470 455 Z" fill="#152033"/>
+    <path d="M130 455 H430 V610 H130 Z" fill="#fffaf0"/>
+    <path d="M170 500 H235 V552 H170 Z M315 500 H380 V552 H315 Z" fill="none" stroke="#152033" stroke-width="14"/>
+    <path d="M520 440 L670 315 L825 440 Z" fill="#152033"/>
+    <path d="M610 440 H910 V620 H610 Z" fill="#fffaf0"/>
+    <path d="M665 495 H730 V550 H665 Z M790 495 H855 V550 H790 Z" fill="none" stroke="#152033" stroke-width="14"/>
+  </g>
+  <path d="M0 650 C190 595 360 705 570 630 C760 565 910 670 1200 615" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".65"/>
+  <circle cx="485" cy="365" r="34" fill="#d9472f" opacity=".72"/>
+  <rect x="478" y="310" width="14" height="115" rx="7" fill="#a74a32" opacity=".5"/>
+</svg>

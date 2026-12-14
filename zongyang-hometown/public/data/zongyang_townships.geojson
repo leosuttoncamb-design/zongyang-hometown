@@ -1,0 +1,5 @@
+{
+  "type": "FeatureCollection",
+  "_comment": "枞阳县乡镇级行政边界 GeoJSON（占位文件）。请用真实乡镇边界数据替换本文件。可通过以下途径获取：1. 阿里云 DataV 数据可视化 2. 高德地图行政区域查询API 3. 天地图开放平台 4. OpenStreetMap overpass-turbo 查询。每个 Feature 的 properties.id 应与 townData.js 中的乡镇 id 对应。",
+  "features": []
+}

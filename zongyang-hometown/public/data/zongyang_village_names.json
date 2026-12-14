@@ -1,0 +1,1445 @@
+{
+  "source": "china-division 2.7.0 / ????? 2023?????????????????? 2023-06-30?",
+  "sourceUrl": "https://github.com/modood/Administrative-divisions-of-China",
+  "note": "????????/????????????? polygon?",
+  "generatedAt": "2026-05-28T23:10:00.786Z",
+  "towns": {
+    "zongyang": {
+      "townName": "枞阳镇",
+      "officialName": "枞阳镇",
+      "streetCode": "340722118",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722118001",
+          "name": "新华居委会",
+          "displayName": "新华社区"
+        },
+        {
+          "code": "340722118002",
+          "name": "建设居委会",
+          "displayName": "建设社区"
+        },
+        {
+          "code": "340722118003",
+          "name": "光明居委会",
+          "displayName": "光明社区"
+        },
+        {
+          "code": "340722118004",
+          "name": "莲花湖居委会",
+          "displayName": "莲花湖社区"
+        },
+        {
+          "code": "340722118005",
+          "name": "胜利居委会",
+          "displayName": "胜利社区"
+        },
+        {
+          "code": "340722118006",
+          "name": "前进居委会",
+          "displayName": "前进社区"
+        },
+        {
+          "code": "340722118007",
+          "name": "湖滨居委会",
+          "displayName": "湖滨社区"
+        },
+        {
+          "code": "340722118008",
+          "name": "下枞阳居委会",
+          "displayName": "下枞阳社区"
+        },
+        {
+          "code": "340722118009",
+          "name": "石岭居委会",
+          "displayName": "石岭社区"
+        },
+        {
+          "code": "340722118010",
+          "name": "蒲洲居委会",
+          "displayName": "蒲洲社区"
+        },
+        {
+          "code": "340722118011",
+          "name": "老庄居委会",
+          "displayName": "老庄社区"
+        },
+        {
+          "code": "340722118012",
+          "name": "石矶头居委会",
+          "displayName": "石矶头社区"
+        },
+        {
+          "code": "340722118013",
+          "name": "旗山居委会",
+          "displayName": "旗山社区"
+        },
+        {
+          "code": "340722118014",
+          "name": "小缸窑居民委员会",
+          "displayName": "小缸窑社区"
+        },
+        {
+          "code": "340722118200",
+          "name": "连城村委会",
+          "displayName": "连城村"
+        },
+        {
+          "code": "340722118201",
+          "name": "沿河村委会",
+          "displayName": "沿河村"
+        },
+        {
+          "code": "340722118202",
+          "name": "展望村委会",
+          "displayName": "展望村"
+        },
+        {
+          "code": "340722118203",
+          "name": "双龙村委会",
+          "displayName": "双龙村"
+        },
+        {
+          "code": "340722118204",
+          "name": "戚矶村委会",
+          "displayName": "戚矶村"
+        },
+        {
+          "code": "340722118205",
+          "name": "郭桥村委会",
+          "displayName": "郭桥村"
+        },
+        {
+          "code": "340722118206",
+          "name": "大青山村委会",
+          "displayName": "大青山村"
+        },
+        {
+          "code": "340722118207",
+          "name": "五一村委会",
+          "displayName": "五一村"
+        },
+        {
+          "code": "340722118208",
+          "name": "古塘村委会",
+          "displayName": "古塘村"
+        },
+        {
+          "code": "340722118209",
+          "name": "青龙村委会",
+          "displayName": "青龙村"
+        },
+        {
+          "code": "340722118210",
+          "name": "长安村委会",
+          "displayName": "长安村"
+        },
+        {
+          "code": "340722118211",
+          "name": "长河村委会",
+          "displayName": "长河村"
+        },
+        {
+          "code": "340722118212",
+          "name": "庆丰村委会",
+          "displayName": "庆丰村"
+        },
+        {
+          "code": "340722118213",
+          "name": "新丰村委会",
+          "displayName": "新丰村"
+        },
+        {
+          "code": "340722118214",
+          "name": "江头村委会",
+          "displayName": "江头村"
+        },
+        {
+          "code": "340722118215",
+          "name": "中南村委会",
+          "displayName": "中南村"
+        }
+      ]
+    },
+    "hengbu": {
+      "townName": "横埠镇",
+      "officialName": "横埠镇",
+      "streetCode": "340722106",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722106001",
+          "name": "雨亭居委会",
+          "displayName": "雨亭社区"
+        },
+        {
+          "code": "340722106002",
+          "name": "范潭居委会",
+          "displayName": "范潭社区"
+        },
+        {
+          "code": "340722106003",
+          "name": "左山居委会",
+          "displayName": "左山社区"
+        },
+        {
+          "code": "340722106200",
+          "name": "黄山村委会",
+          "displayName": "黄山村"
+        },
+        {
+          "code": "340722106201",
+          "name": "官塘村委会",
+          "displayName": "官塘村"
+        },
+        {
+          "code": "340722106202",
+          "name": "中义村委会",
+          "displayName": "中义村"
+        },
+        {
+          "code": "340722106203",
+          "name": "左岗村委会",
+          "displayName": "左岗村"
+        },
+        {
+          "code": "340722106205",
+          "name": "孙岗村委会",
+          "displayName": "孙岗村"
+        },
+        {
+          "code": "340722106206",
+          "name": "横山村委会",
+          "displayName": "横山村"
+        },
+        {
+          "code": "340722106207",
+          "name": "新庄村委会",
+          "displayName": "新庄村"
+        },
+        {
+          "code": "340722106208",
+          "name": "方正村委会",
+          "displayName": "方正村"
+        },
+        {
+          "code": "340722106210",
+          "name": "谋道村委会",
+          "displayName": "谋道村"
+        },
+        {
+          "code": "340722106211",
+          "name": "合龙村委会",
+          "displayName": "合龙村"
+        },
+        {
+          "code": "340722106212",
+          "name": "利华村委会",
+          "displayName": "利华村"
+        },
+        {
+          "code": "340722106213",
+          "name": "山水村委会",
+          "displayName": "山水村"
+        },
+        {
+          "code": "340722106214",
+          "name": "育才村委会",
+          "displayName": "育才村"
+        },
+        {
+          "code": "340722106215",
+          "name": "少丰村委会",
+          "displayName": "少丰村"
+        },
+        {
+          "code": "340722106216",
+          "name": "联丰村委会",
+          "displayName": "联丰村"
+        },
+        {
+          "code": "340722106217",
+          "name": "周岗村委会",
+          "displayName": "周岗村"
+        },
+        {
+          "code": "340722106218",
+          "name": "新华村委会",
+          "displayName": "新华村"
+        },
+        {
+          "code": "340722106219",
+          "name": "横埠村委会",
+          "displayName": "横埠村"
+        },
+        {
+          "code": "340722106220",
+          "name": "龙山村委会",
+          "displayName": "龙山村"
+        }
+      ]
+    },
+    "fushan": {
+      "townName": "浮山镇",
+      "officialName": "浮山镇",
+      "streetCode": "340722111",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722111200",
+          "name": "浮渡村委会",
+          "displayName": "浮渡村"
+        },
+        {
+          "code": "340722111201",
+          "name": "太平村委会",
+          "displayName": "太平村"
+        },
+        {
+          "code": "340722111202",
+          "name": "向阳村委会",
+          "displayName": "向阳村"
+        },
+        {
+          "code": "340722111203",
+          "name": "女儿桥村委会",
+          "displayName": "女儿桥村"
+        },
+        {
+          "code": "340722111204",
+          "name": "浮山村委会",
+          "displayName": "浮山村"
+        }
+      ]
+    },
+    "tanggou": {
+      "townName": "汤沟镇",
+      "officialName": "汤沟镇",
+      "streetCode": "340722120",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722120001",
+          "name": "新华居委会",
+          "displayName": "新华社区"
+        },
+        {
+          "code": "340722120002",
+          "name": "造福居委会",
+          "displayName": "造福社区"
+        },
+        {
+          "code": "340722120200",
+          "name": "跃进村委会",
+          "displayName": "跃进村"
+        },
+        {
+          "code": "340722120201",
+          "name": "大新村委会",
+          "displayName": "大新村"
+        },
+        {
+          "code": "340722120202",
+          "name": "肇丰村委会",
+          "displayName": "肇丰村"
+        },
+        {
+          "code": "340722120203",
+          "name": "莲花村委会",
+          "displayName": "莲花村"
+        },
+        {
+          "code": "340722120204",
+          "name": "江庄村委会",
+          "displayName": "江庄村"
+        },
+        {
+          "code": "340722120205",
+          "name": "官峰村委会",
+          "displayName": "官峰村"
+        },
+        {
+          "code": "340722120206",
+          "name": "勤俭村委会",
+          "displayName": "勤俭村"
+        },
+        {
+          "code": "340722120207",
+          "name": "新风村委会",
+          "displayName": "新风村"
+        },
+        {
+          "code": "340722120208",
+          "name": "先进村委会",
+          "displayName": "先进村"
+        },
+        {
+          "code": "340722120209",
+          "name": "陈公村委会",
+          "displayName": "陈公村"
+        },
+        {
+          "code": "340722120210",
+          "name": "明星村委会",
+          "displayName": "明星村"
+        },
+        {
+          "code": "340722120211",
+          "name": "龙潭村委会",
+          "displayName": "龙潭村"
+        },
+        {
+          "code": "340722120212",
+          "name": "江厂村委会",
+          "displayName": "江厂村"
+        },
+        {
+          "code": "340722120213",
+          "name": "南旺村委会",
+          "displayName": "南旺村"
+        },
+        {
+          "code": "340722120214",
+          "name": "一心村委会",
+          "displayName": "一心村"
+        },
+        {
+          "code": "340722120215",
+          "name": "桂坝村委会",
+          "displayName": "桂坝村"
+        },
+        {
+          "code": "340722120216",
+          "name": "龙堤村委会",
+          "displayName": "龙堤村"
+        },
+        {
+          "code": "340722120217",
+          "name": "共义村委会",
+          "displayName": "共义村"
+        },
+        {
+          "code": "340722120218",
+          "name": "红星村委会",
+          "displayName": "红星村"
+        },
+        {
+          "code": "340722120219",
+          "name": "中心村委会",
+          "displayName": "中心村"
+        },
+        {
+          "code": "340722120220",
+          "name": "农庄村委会",
+          "displayName": "农庄村"
+        },
+        {
+          "code": "340722120221",
+          "name": "黄仪村委会",
+          "displayName": "黄仪村"
+        },
+        {
+          "code": "340722120222",
+          "name": "民胜村委会",
+          "displayName": "民胜村"
+        },
+        {
+          "code": "340722120223",
+          "name": "彭山村委会",
+          "displayName": "彭山村"
+        },
+        {
+          "code": "340722120224",
+          "name": "田间村委会",
+          "displayName": "田间村"
+        },
+        {
+          "code": "340722120225",
+          "name": "后湖村委会",
+          "displayName": "后湖村"
+        },
+        {
+          "code": "340722120226",
+          "name": "新河村委会",
+          "displayName": "新河村"
+        },
+        {
+          "code": "340722120227",
+          "name": "长沙村委会",
+          "displayName": "长沙村"
+        },
+        {
+          "code": "340722120228",
+          "name": "木排村委会",
+          "displayName": "木排村"
+        },
+        {
+          "code": "340722120229",
+          "name": "新农村委会",
+          "displayName": "新农村"
+        }
+      ]
+    },
+    "yijin": {
+      "townName": "义津镇",
+      "officialName": "义津镇",
+      "streetCode": "340722110",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722110001",
+          "name": "义津社区居民委员会",
+          "displayName": "义津社区社区"
+        },
+        {
+          "code": "340722110002",
+          "name": "杨湾社区居民委员会",
+          "displayName": "杨湾社区社区"
+        },
+        {
+          "code": "340722110200",
+          "name": "牛集村委会",
+          "displayName": "牛集村"
+        },
+        {
+          "code": "340722110201",
+          "name": "义津村委会",
+          "displayName": "义津村"
+        },
+        {
+          "code": "340722110202",
+          "name": "塔桥村委会",
+          "displayName": "塔桥村"
+        },
+        {
+          "code": "340722110203",
+          "name": "义东村委会",
+          "displayName": "义东村"
+        },
+        {
+          "code": "340722110204",
+          "name": "北圣村委会",
+          "displayName": "北圣村"
+        },
+        {
+          "code": "340722110205",
+          "name": "姚王村委会",
+          "displayName": "姚王村"
+        },
+        {
+          "code": "340722110206",
+          "name": "高升村委会",
+          "displayName": "高升村"
+        },
+        {
+          "code": "340722110207",
+          "name": "朱公村委会",
+          "displayName": "朱公村"
+        },
+        {
+          "code": "340722110208",
+          "name": "增丰村委会",
+          "displayName": "增丰村"
+        },
+        {
+          "code": "340722110209",
+          "name": "菁华村委会",
+          "displayName": "菁华村"
+        },
+        {
+          "code": "340722110210",
+          "name": "先让村委会",
+          "displayName": "先让村"
+        },
+        {
+          "code": "340722110211",
+          "name": "双兴村委会",
+          "displayName": "双兴村"
+        },
+        {
+          "code": "340722110212",
+          "name": "胜利村委会",
+          "displayName": "胜利村"
+        }
+      ]
+    },
+    "qianqiao": {
+      "townName": "钱桥镇",
+      "officialName": "钱桥镇",
+      "streetCode": "340722108",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722108200",
+          "name": "钱桥村委会",
+          "displayName": "钱桥村"
+        },
+        {
+          "code": "340722108201",
+          "name": "兴旺村委会",
+          "displayName": "兴旺村"
+        },
+        {
+          "code": "340722108202",
+          "name": "新埠村委会",
+          "displayName": "新埠村"
+        },
+        {
+          "code": "340722108203",
+          "name": "朝阳村委会",
+          "displayName": "朝阳村"
+        },
+        {
+          "code": "340722108204",
+          "name": "洪湾村委会",
+          "displayName": "洪湾村"
+        },
+        {
+          "code": "340722108205",
+          "name": "高丰村委会",
+          "displayName": "高丰村"
+        },
+        {
+          "code": "340722108206",
+          "name": "宣庄村委会",
+          "displayName": "宣庄村"
+        },
+        {
+          "code": "340722108207",
+          "name": "石马村委会",
+          "displayName": "石马村"
+        },
+        {
+          "code": "340722108208",
+          "name": "马塘村委会",
+          "displayName": "马塘村"
+        },
+        {
+          "code": "340722108209",
+          "name": "大塘村委会",
+          "displayName": "大塘村"
+        },
+        {
+          "code": "340722108210",
+          "name": "邹姚村委会",
+          "displayName": "邹姚村"
+        }
+      ]
+    },
+    "huigong": {
+      "townName": "会宫镇",
+      "officialName": "会宫镇",
+      "streetCode": "340722112",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722112001",
+          "name": "会宫社区居民委员会",
+          "displayName": "会宫社区社区"
+        },
+        {
+          "code": "340722112200",
+          "name": "会宫村委会",
+          "displayName": "会宫村"
+        },
+        {
+          "code": "340722112201",
+          "name": "栏桥村委会",
+          "displayName": "栏桥村"
+        },
+        {
+          "code": "340722112203",
+          "name": "毕山村委会",
+          "displayName": "毕山村"
+        },
+        {
+          "code": "340722112204",
+          "name": "庆华村委会",
+          "displayName": "庆华村"
+        },
+        {
+          "code": "340722112205",
+          "name": "建设村委会",
+          "displayName": "建设村"
+        },
+        {
+          "code": "340722112206",
+          "name": "老桥村委会",
+          "displayName": "老桥村"
+        },
+        {
+          "code": "340722112207",
+          "name": "拔茅村委会",
+          "displayName": "拔茅村"
+        },
+        {
+          "code": "340722112208",
+          "name": "城山村委会",
+          "displayName": "城山村"
+        },
+        {
+          "code": "340722112209",
+          "name": "安凤村委会",
+          "displayName": "安凤村"
+        },
+        {
+          "code": "340722112210",
+          "name": "晓春村委会",
+          "displayName": "晓春村"
+        },
+        {
+          "code": "340722112211",
+          "name": "光裕村委会",
+          "displayName": "光裕村"
+        }
+      ]
+    },
+    "oushan": {
+      "townName": "𠙶山镇",
+      "officialName": "欧山镇",
+      "streetCode": "340722119",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722119001",
+          "name": "护国居委会",
+          "displayName": "护国社区"
+        },
+        {
+          "code": "340722119200",
+          "name": "大港村委会",
+          "displayName": "大港村"
+        },
+        {
+          "code": "340722119201",
+          "name": "万桥村委会",
+          "displayName": "万桥村"
+        },
+        {
+          "code": "340722119202",
+          "name": "巢山村委会",
+          "displayName": "巢山村"
+        },
+        {
+          "code": "340722119203",
+          "name": "桃花村委会",
+          "displayName": "桃花村"
+        },
+        {
+          "code": "340722119204",
+          "name": "破罡村委会",
+          "displayName": "破罡村"
+        },
+        {
+          "code": "340722119205",
+          "name": "周山村委会",
+          "displayName": "周山村"
+        },
+        {
+          "code": "340722119206",
+          "name": "白荡湖村委会",
+          "displayName": "白荡湖村"
+        },
+        {
+          "code": "340722119207",
+          "name": "欧山村委会",
+          "displayName": "欧山村"
+        },
+        {
+          "code": "340722119208",
+          "name": "新开村委会",
+          "displayName": "新开村"
+        },
+        {
+          "code": "340722119209",
+          "name": "凤仪村委会",
+          "displayName": "凤仪村"
+        },
+        {
+          "code": "340722119210",
+          "name": "红旗村委会",
+          "displayName": "红旗村"
+        },
+        {
+          "code": "340722119211",
+          "name": "红巾村委会",
+          "displayName": "红巾村"
+        }
+      ]
+    },
+    "qilin": {
+      "townName": "麒麟镇",
+      "officialName": "麒麟镇",
+      "streetCode": "340722109",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722109200",
+          "name": "麒麟村委会",
+          "displayName": "麒麟村"
+        },
+        {
+          "code": "340722109201",
+          "name": "泊塘村委会",
+          "displayName": "泊塘村"
+        },
+        {
+          "code": "340722109202",
+          "name": "梅花村委会",
+          "displayName": "梅花村"
+        },
+        {
+          "code": "340722109203",
+          "name": "石婆村委会",
+          "displayName": "石婆村"
+        },
+        {
+          "code": "340722109204",
+          "name": "新安村委会",
+          "displayName": "新安村"
+        },
+        {
+          "code": "340722109205",
+          "name": "阳和村委会",
+          "displayName": "阳和村"
+        },
+        {
+          "code": "340722109206",
+          "name": "岱鳌村委会",
+          "displayName": "岱鳌村"
+        }
+      ]
+    },
+    "yutan": {
+      "townName": "雨坛镇",
+      "officialName": "雨坛镇",
+      "streetCode": "340722117",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722117200",
+          "name": "雨坛村委会",
+          "displayName": "雨坛村"
+        },
+        {
+          "code": "340722117201",
+          "name": "云龙村委会",
+          "displayName": "云龙村"
+        },
+        {
+          "code": "340722117202",
+          "name": "高甸村委会",
+          "displayName": "高甸村"
+        },
+        {
+          "code": "340722117203",
+          "name": "双丰村委会",
+          "displayName": "双丰村"
+        },
+        {
+          "code": "340722117204",
+          "name": "合响村委会",
+          "displayName": "合响村"
+        },
+        {
+          "code": "340722117205",
+          "name": "新塘村委会",
+          "displayName": "新塘村"
+        },
+        {
+          "code": "340722117206",
+          "name": "新民村委会",
+          "displayName": "新民村"
+        },
+        {
+          "code": "340722117207",
+          "name": "先锋村委会",
+          "displayName": "先锋村"
+        },
+        {
+          "code": "340722117208",
+          "name": "查岭村委会",
+          "displayName": "查岭村"
+        },
+        {
+          "code": "340722117209",
+          "name": "高峰村委会",
+          "displayName": "高峰村"
+        }
+      ]
+    },
+    "guanbuqiao": {
+      "townName": "官埠桥镇",
+      "officialName": "官埠桥镇",
+      "streetCode": "340722113",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722113200",
+          "name": "官桥村委会",
+          "displayName": "官桥村"
+        },
+        {
+          "code": "340722113201",
+          "name": "向东村委会",
+          "displayName": "向东村"
+        },
+        {
+          "code": "340722113202",
+          "name": "岱冲村委会",
+          "displayName": "岱冲村"
+        },
+        {
+          "code": "340722113203",
+          "name": "官山村委会",
+          "displayName": "官山村"
+        },
+        {
+          "code": "340722113204",
+          "name": "继光村委会",
+          "displayName": "继光村"
+        },
+        {
+          "code": "340722113205",
+          "name": "黄华村委会",
+          "displayName": "黄华村"
+        },
+        {
+          "code": "340722113206",
+          "name": "祖农村委会",
+          "displayName": "祖农村"
+        },
+        {
+          "code": "340722113207",
+          "name": "龙桥村委会",
+          "displayName": "龙桥村"
+        },
+        {
+          "code": "340722113208",
+          "name": "宋马村委会",
+          "displayName": "宋马村"
+        },
+        {
+          "code": "340722113209",
+          "name": "陆岗村委会",
+          "displayName": "陆岗村"
+        },
+        {
+          "code": "340722113210",
+          "name": "团山村委会",
+          "displayName": "团山村"
+        }
+      ]
+    },
+    "bailiu": {
+      "townName": "白柳镇",
+      "officialName": "白柳镇",
+      "streetCode": "340722116",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722116001",
+          "name": "公塥居委会",
+          "displayName": "公塥社区"
+        },
+        {
+          "code": "340722116200",
+          "name": "公塥村委会",
+          "displayName": "公塥村"
+        },
+        {
+          "code": "340722116201",
+          "name": "古楼村委会",
+          "displayName": "古楼村"
+        },
+        {
+          "code": "340722116202",
+          "name": "龙城村委会",
+          "displayName": "龙城村"
+        },
+        {
+          "code": "340722116203",
+          "name": "桂元村委会",
+          "displayName": "桂元村"
+        },
+        {
+          "code": "340722116204",
+          "name": "山河村委会",
+          "displayName": "山河村"
+        },
+        {
+          "code": "340722116205",
+          "name": "小岭村委会",
+          "displayName": "小岭村"
+        },
+        {
+          "code": "340722116206",
+          "name": "龙井村委会",
+          "displayName": "龙井村"
+        },
+        {
+          "code": "340722116207",
+          "name": "旸岭村委会",
+          "displayName": "旸岭村"
+        }
+      ]
+    },
+    "qianpu": {
+      "townName": "钱铺镇",
+      "officialName": "钱铺镇",
+      "streetCode": "340722114",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722114200",
+          "name": "钱铺村委会",
+          "displayName": "钱铺村"
+        },
+        {
+          "code": "340722114201",
+          "name": "鹿狮村委会",
+          "displayName": "鹿狮村"
+        },
+        {
+          "code": "340722114202",
+          "name": "井边村委会",
+          "displayName": "井边村"
+        },
+        {
+          "code": "340722114203",
+          "name": "虎栈村委会",
+          "displayName": "虎栈村"
+        },
+        {
+          "code": "340722114204",
+          "name": "将军村委会",
+          "displayName": "将军村"
+        },
+        {
+          "code": "340722114205",
+          "name": "黄岗村委会",
+          "displayName": "黄岗村"
+        },
+        {
+          "code": "340722114206",
+          "name": "长山村委会",
+          "displayName": "长山村"
+        },
+        {
+          "code": "340722114207",
+          "name": "黄冲村委会",
+          "displayName": "黄冲村"
+        },
+        {
+          "code": "340722114208",
+          "name": "南岭村委会",
+          "displayName": "南岭村"
+        }
+      ]
+    },
+    "xiangpu": {
+      "townName": "项铺镇",
+      "officialName": "项铺镇",
+      "streetCode": "340722107",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722107200",
+          "name": "项金村委会",
+          "displayName": "项金村"
+        },
+        {
+          "code": "340722107201",
+          "name": "龙虎村委会",
+          "displayName": "龙虎村"
+        },
+        {
+          "code": "340722107202",
+          "name": "柳西村委会",
+          "displayName": "柳西村"
+        },
+        {
+          "code": "340722107203",
+          "name": "白石村委会",
+          "displayName": "白石村"
+        },
+        {
+          "code": "340722107204",
+          "name": "边山村委会",
+          "displayName": "边山村"
+        },
+        {
+          "code": "340722107205",
+          "name": "石溪村委会",
+          "displayName": "石溪村"
+        }
+      ]
+    },
+    "jinshe": {
+      "townName": "金社镇",
+      "officialName": "金社镇",
+      "streetCode": "340722115",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722115200",
+          "name": "杨市村委会",
+          "displayName": "杨市村"
+        },
+        {
+          "code": "340722115201",
+          "name": "长溪村委会",
+          "displayName": "长溪村"
+        },
+        {
+          "code": "340722115202",
+          "name": "云岭村委会",
+          "displayName": "云岭村"
+        },
+        {
+          "code": "340722115203",
+          "name": "枫冲村委会",
+          "displayName": "枫冲村"
+        },
+        {
+          "code": "340722115204",
+          "name": "金渡村委会",
+          "displayName": "金渡村"
+        },
+        {
+          "code": "340722115205",
+          "name": "金山村委会",
+          "displayName": "金山村"
+        },
+        {
+          "code": "340722115206",
+          "name": "龙口村委会",
+          "displayName": "龙口村"
+        },
+        {
+          "code": "340722115207",
+          "name": "桃山村委会",
+          "displayName": "桃山村"
+        },
+        {
+          "code": "340722115208",
+          "name": "向荣村委会",
+          "displayName": "向荣村"
+        },
+        {
+          "code": "340722115209",
+          "name": "星河村委会",
+          "displayName": "星河村"
+        },
+        {
+          "code": "340722115210",
+          "name": "秀山村委会",
+          "displayName": "秀山村"
+        },
+        {
+          "code": "340722115211",
+          "name": "鳌山村委会",
+          "displayName": "鳌山村"
+        }
+      ]
+    },
+    "baimei": {
+      "townName": "白梅乡",
+      "officialName": "白梅乡",
+      "streetCode": "340722205",
+      "areaCode": "340722",
+      "villages": [
+        {
+          "code": "340722205200",
+          "name": "岩前村委会",
+          "displayName": "岩前村"
+        },
+        {
+          "code": "340722205201",
+          "name": "大岭村委会",
+          "displayName": "大岭村"
+        },
+        {
+          "code": "340722205202",
+          "name": "东山村委会",
+          "displayName": "东山村"
+        },
+        {
+          "code": "340722205203",
+          "name": "黄石村委会",
+          "displayName": "黄石村"
+        },
+        {
+          "code": "340722205204",
+          "name": "柳峰村委会",
+          "displayName": "柳峰村"
+        },
+        {
+          "code": "340722205205",
+          "name": "孙畈村委会",
+          "displayName": "孙畈村"
+        },
+        {
+          "code": "340722205206",
+          "name": "小街村委会",
+          "displayName": "小街村"
+        },
+        {
+          "code": "340722205207",
+          "name": "翼青村委会",
+          "displayName": "翼青村"
+        }
+      ]
+    },
+    "laozhou": {
+      "townName": "老洲镇",
+      "officialName": "老洲镇",
+      "streetCode": "340711102",
+      "areaCode": "340711",
+      "villages": [
+        {
+          "code": "340711102200",
+          "name": "沙池村委会",
+          "displayName": "沙池村"
+        },
+        {
+          "code": "340711102201",
+          "name": "罗墩村委会",
+          "displayName": "罗墩村"
+        },
+        {
+          "code": "340711102202",
+          "name": "红杨村委会",
+          "displayName": "红杨村"
+        },
+        {
+          "code": "340711102203",
+          "name": "高沿村委会",
+          "displayName": "高沿村"
+        },
+        {
+          "code": "340711102204",
+          "name": "桐贵村委会",
+          "displayName": "桐贵村"
+        },
+        {
+          "code": "340711102205",
+          "name": "陶圩村委会",
+          "displayName": "陶圩村"
+        },
+        {
+          "code": "340711102206",
+          "name": "同心村委会",
+          "displayName": "同心村"
+        },
+        {
+          "code": "340711102207",
+          "name": "下圩村委会",
+          "displayName": "下圩村"
+        },
+        {
+          "code": "340711102208",
+          "name": "老洲村委会",
+          "displayName": "老洲村"
+        },
+        {
+          "code": "340711102209",
+          "name": "同乐村委会",
+          "displayName": "同乐村"
+        },
+        {
+          "code": "340711102210",
+          "name": "裕丰村委会",
+          "displayName": "裕丰村"
+        },
+        {
+          "code": "340711102211",
+          "name": "老湾村委会",
+          "displayName": "老湾村"
+        },
+        {
+          "code": "340711102212",
+          "name": "联合村委会",
+          "displayName": "联合村"
+        },
+        {
+          "code": "340711102213",
+          "name": "横裕村委会",
+          "displayName": "横裕村"
+        },
+        {
+          "code": "340711102214",
+          "name": "桃源村委会",
+          "displayName": "桃源村"
+        },
+        {
+          "code": "340711102215",
+          "name": "源潭村委会",
+          "displayName": "源潭村"
+        },
+        {
+          "code": "340711102216",
+          "name": "姚岗村委会",
+          "displayName": "姚岗村"
+        },
+        {
+          "code": "340711102217",
+          "name": "王套村委会",
+          "displayName": "王套村"
+        },
+        {
+          "code": "340711102218",
+          "name": "鸭河村委会",
+          "displayName": "鸭河村"
+        }
+      ]
+    },
+    "chenyaohu": {
+      "townName": "陈瑶湖镇",
+      "officialName": "陈瑶湖镇",
+      "streetCode": "340711103",
+      "areaCode": "340711",
+      "villages": [
+        {
+          "code": "340711103200",
+          "name": "水圩村委会",
+          "displayName": "水圩村"
+        },
+        {
+          "code": "340711103201",
+          "name": "花园村委会",
+          "displayName": "花园村"
+        },
+        {
+          "code": "340711103202",
+          "name": "前河村委会",
+          "displayName": "前河村"
+        },
+        {
+          "code": "340711103203",
+          "name": "老排村委会",
+          "displayName": "老排村"
+        },
+        {
+          "code": "340711103204",
+          "name": "普济村委会",
+          "displayName": "普济村"
+        },
+        {
+          "code": "340711103205",
+          "name": "白云村委会",
+          "displayName": "白云村"
+        },
+        {
+          "code": "340711103206",
+          "name": "麒凤村委会",
+          "displayName": "麒凤村"
+        },
+        {
+          "code": "340711103207",
+          "name": "青山村委会",
+          "displayName": "青山村"
+        },
+        {
+          "code": "340711103208",
+          "name": "花山村委会",
+          "displayName": "花山村"
+        },
+        {
+          "code": "340711103209",
+          "name": "高桥村委会",
+          "displayName": "高桥村"
+        },
+        {
+          "code": "340711103210",
+          "name": "龙王咀村委会",
+          "displayName": "龙王咀村"
+        },
+        {
+          "code": "340711103211",
+          "name": "苎镇村委会",
+          "displayName": "苎镇村"
+        },
+        {
+          "code": "340711103212",
+          "name": "官渡村委会",
+          "displayName": "官渡村"
+        },
+        {
+          "code": "340711103213",
+          "name": "虾溪村委会",
+          "displayName": "虾溪村"
+        },
+        {
+          "code": "340711103214",
+          "name": "后河村委会",
+          "displayName": "后河村"
+        }
+      ]
+    },
+    "zhoutan": {
+      "townName": "周潭镇",
+      "officialName": "周潭镇",
+      "streetCode": "340711104",
+      "areaCode": "340711",
+      "villages": [
+        {
+          "code": "340711104200",
+          "name": "周潭村委会",
+          "displayName": "周潭村"
+        },
+        {
+          "code": "340711104201",
+          "name": "大山村委会",
+          "displayName": "大山村"
+        },
+        {
+          "code": "340711104202",
+          "name": "施湾村委会",
+          "displayName": "施湾村"
+        },
+        {
+          "code": "340711104203",
+          "name": "枫林村委会",
+          "displayName": "枫林村"
+        },
+        {
+          "code": "340711104204",
+          "name": "凤凰村委会",
+          "displayName": "凤凰村"
+        },
+        {
+          "code": "340711104205",
+          "name": "七井村委会",
+          "displayName": "七井村"
+        },
+        {
+          "code": "340711104206",
+          "name": "永兴村委会",
+          "displayName": "永兴村"
+        },
+        {
+          "code": "340711104207",
+          "name": "吴桥村委会",
+          "displayName": "吴桥村"
+        },
+        {
+          "code": "340711104208",
+          "name": "田埠村委会",
+          "displayName": "田埠村"
+        },
+        {
+          "code": "340711104209",
+          "name": "彭桥村委会",
+          "displayName": "彭桥村"
+        },
+        {
+          "code": "340711104210",
+          "name": "澄英村委会",
+          "displayName": "澄英村"
+        }
+      ]
+    }
+  }
+}

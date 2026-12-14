@@ -1,0 +1,12 @@
+# 遇见枞阳 wenwu.online
+# 这份文件由 scripts/generate-seo.js 生成，请改 src/routes.js 而不是直接改这里。
+
+User-agent: *
+Allow: /
+Disallow: /chat
+Disallow: /shiqu
+Disallow: /admin
+Disallow: /personality
+Disallow: /api/
+
+Sitemap: https://wenwu.online/sitemap.xml

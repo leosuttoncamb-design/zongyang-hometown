@@ -1,0 +1,291 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========== Base Styles ========== */
+@layer base {
+  /* Chrome heights, notch included. On desktop every env() resolves to 0, so
+     these stay exactly 4rem / 3rem and the desktop layout is untouched. */
+  :root {
+    /* 样式表的构建标记。作用有二：
+       一是排障时能直接读出当前样式来自哪一版
+       （getComputedStyle(document.documentElement).getPropertyValue('--zy-css-build')）；
+       二是保证样式内容变化 → 文件哈希变化。2026-08-27 踩过一次：nginx 误配把 CSS 的
+       Content-Type 发成 application/octet-stream，而 /assets/ 是 immutable 一年缓存，
+       CDN 把错误类型冻住了；源站改对之后只有换文件名才能让 CDN 重新回源。 */
+    --zy-css-build: "20260827";
+
+    --app-header-h: calc(4rem + env(safe-area-inset-top));
+    --app-topbar-h: calc(3rem + env(safe-area-inset-top));
+    --app-nav-h: calc(3.25rem + env(safe-area-inset-bottom));
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'Noto Sans SC', 'Source Han Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background-color: #f5f0e8;
+    color: #1a1a2e;
+    overflow-x: hidden;
+    min-height: 100vh;
+    /* Stops iOS from inflating text in landscape and kills the 300ms tap delay. */
+    -webkit-text-size-adjust: 100%;
+    touch-action: manipulation;
+  }
+
+  /* Inputs below 16px make iOS Safari zoom the page on focus. */
+  @media (max-width: 767px) {
+    input,
+    select,
+    textarea {
+      font-size: max(16px, 1em);
+    }
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background-color: rgba(45, 106, 79, 0.25);
+    color: #1b4332;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Serif SC', 'Source Han Serif SC', 'STSong', serif;
+  }
+}
+
+/* ========== Component Styles ========== */
+@layer components {
+  /* Glass morphism card */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    box-shadow: 0 4px 24px rgba(26, 26, 46, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .glass-card:hover {
+    box-shadow: 0 12px 40px rgba(26, 26, 46, 0.14);
+    transform: translateY(-3px);
+    border-color: rgba(45, 106, 79, 0.2);
+  }
+
+  /* Chinese decorative frame */
+  .cn-frame {
+    position: relative;
+    border: 1px solid rgba(45, 106, 79, 0.15);
+    border-radius: 12px;
+  }
+
+  .cn-frame::before,
+  .cn-frame::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-color: rgba(201, 162, 39, 0.4);
+    border-style: solid;
+  }
+
+  .cn-frame::before {
+    top: -3px;
+    left: -3px;
+    border-width: 2px 0 0 2px;
+    border-radius: 4px 0 0 0;
+  }
+
+  .cn-frame::after {
+    bottom: -3px;
+    right: -3px;
+    border-width: 0 2px 2px 0;
+    border-radius: 0 0 4px 0;
+  }
+
+  /* Ink brush underline */
+  .ink-underline {
+    position: relative;
+    display: inline-block;
+  }
+
+  .ink-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 5%;
+    right: 5%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #c9a227 20%, #c9a227 80%, transparent);
+    border-radius: 2px;
+    opacity: 0.7;
+  }
+
+  /* Section title with side decorations */
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: center;
+  }
+
+  .section-title::before,
+  .section-title::after {
+    content: '';
+    flex: 0 0 60px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(45, 106, 79, 0.4), transparent);
+  }
+
+  /* Default chat backdrop — a warm paper tone with a faint woven texture,
+     overridden inline when a VIP picks their own wallpaper. */
+  .chat-wallpaper {
+    background-color: #ece5d8;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(45, 106, 79, 0.05) 0, transparent 45%),
+      radial-gradient(circle at 82% 78%, rgba(201, 162, 39, 0.07) 0, transparent 50%),
+      repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.35) 0 2px, transparent 2px 8px);
+  }
+
+  /* Wave divider SVG shape */
+  .wave-top {
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 60px;
+    overflow: hidden;
+  }
+
+  .wave-bottom {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 60px;
+    overflow: hidden;
+    transform: scaleY(-1);
+  }
+}
+
+/* ========== SVG Map Styles ========== */
+.map-township {
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  stroke: rgba(245, 240, 232, 0.8);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.map-township:hover {
+  filter: brightness(1.15) saturate(1.1);
+  stroke: #c9a227;
+  stroke-width: 2.5;
+}
+
+.map-township.active {
+  stroke: #c9a227;
+  stroke-width: 3;
+  filter: brightness(1.2) saturate(1.2);
+}
+
+.map-township.old-region {
+  stroke-dasharray: 6 3;
+  stroke: rgba(201, 162, 39, 0.5);
+}
+
+.map-township.old-region:hover {
+  stroke-dasharray: none;
+}
+
+.map-label {
+  pointer-events: none;
+  font-family: 'Noto Sans SC', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  fill: #1a1a2e;
+  text-anchor: middle;
+  dominant-baseline: central;
+  text-shadow: 0 0 3px rgba(245, 240, 232, 0.9), 0 0 6px rgba(245, 240, 232, 0.6);
+  transition: font-size 0.3s ease;
+}
+
+.map-label-bg {
+  pointer-events: none;
+  fill: rgba(245, 240, 232, 0.6);
+  rx: 4;
+  ry: 4;
+}
+
+/* ========== Scrollbar ========== */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(45, 106, 79, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(45, 106, 79, 0.4);
+}
+
+/* ========== Custom Animations ========== */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent 25%, rgba(255,255,255,0.3) 50%, transparent 75%);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes ripple {
+  0% { transform: scale(0.8); opacity: 1; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 640px) {
+  .map-label {
+    font-size: 8px;
+  }
+
+  .glass-card {
+    border-radius: 14px;
+  }
+}
+
+/* ========== 站内图标（见 src/components/Icon.jsx）========== */
+/*
+ * PNG 当蒙版用、底色取 currentColor：一套黑色线性图标就能在深浅底、
+ * 彩色按钮里各自跟着文字变色。mask 只看 alpha 通道，所以原图是什么颜色不影响。
+ */
+.zy-icon {
+  display: inline-block;
+  flex: none;
+  background-color: currentColor;
+  -webkit-mask-image: var(--zy-icon);
+  mask-image: var(--zy-icon);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}

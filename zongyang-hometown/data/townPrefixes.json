@@ -1,0 +1,100 @@
+{
+  "_comment": "枞阳县乡镇名单 —— 注册/改昵称时昵称前缀的唯一数据源。前端(src/AuthPage.jsx、src/components/Header.jsx)和后端(server.js)共用这一份，改这里即可，不需要两边手工同步。放在 data/ 是因为部署包只含 dist/、server.js、package.json、data/，src/ 不上服务器。",
+  "towns": [
+    {
+      "id": "zongyang",
+      "name": "枞阳镇",
+      "prefix": "枞阳"
+    },
+    {
+      "id": "hengbu",
+      "name": "横埠镇",
+      "prefix": "横埠"
+    },
+    {
+      "id": "fushan",
+      "name": "浮山镇",
+      "prefix": "浮山"
+    },
+    {
+      "id": "tanggou",
+      "name": "汤沟镇",
+      "prefix": "汤沟"
+    },
+    {
+      "id": "yijin",
+      "name": "义津镇",
+      "prefix": "义津"
+    },
+    {
+      "id": "qianqiao",
+      "name": "钱桥镇",
+      "prefix": "钱桥"
+    },
+    {
+      "id": "huigong",
+      "name": "会宫镇",
+      "prefix": "会宫"
+    },
+    {
+      "id": "oushan",
+      "name": "𠙶山镇",
+      "prefix": "𠙶山"
+    },
+    {
+      "id": "qilin",
+      "name": "麒麟镇",
+      "prefix": "麒麟"
+    },
+    {
+      "id": "yutan",
+      "name": "雨坛镇",
+      "prefix": "雨坛"
+    },
+    {
+      "id": "guanbuqiao",
+      "name": "官埠桥镇",
+      "prefix": "官埠桥"
+    },
+    {
+      "id": "bailiu",
+      "name": "白柳镇",
+      "prefix": "白柳"
+    },
+    {
+      "id": "qianpu",
+      "name": "钱铺镇",
+      "prefix": "钱铺"
+    },
+    {
+      "id": "xiangpu",
+      "name": "项铺镇",
+      "prefix": "项铺"
+    },
+    {
+      "id": "jinshe",
+      "name": "金社镇",
+      "prefix": "金社"
+    },
+    {
+      "id": "baimei",
+      "name": "白梅乡",
+      "prefix": "白梅"
+    },
+    {
+      "id": "laozhou",
+      "name": "老洲镇",
+      "prefix": "老洲"
+    },
+    {
+      "id": "chenyaohu",
+      "name": "陈瑶湖镇",
+      "prefix": "陈瑶湖"
+    },
+    {
+      "id": "zhoutan",
+      "name": "周潭镇",
+      "prefix": "周潭"
+    }
+  ]
+}

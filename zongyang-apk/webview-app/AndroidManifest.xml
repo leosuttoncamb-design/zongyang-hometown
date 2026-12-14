@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  枞阳 APP —— 自带 WebView 容器的独立应用。
+
+  和之前那个 TWA 壳子的根本区别：TWA 没有浏览器内核，要把网址交给手机上的
+  Chrome 去开；这个应用在自己的窗口里用系统 WebView 渲染，不依赖 Chrome，
+  也不会跳出去。包名和签名沿用旧的，可以直接覆盖安装。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="online.wenwu.zongyang"
+    android:versionCode="20"
+    android:versionName="3.2.1">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- 录音是方言跟读要用的；没有也不影响其它功能，运行时再申请 -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- 新消息 / 新版本通知。安卓 13 起要在运行时问一次 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- 开机后把后台检查重新排上（见 BootReceiver） -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- 安卓 9 及以下，系统下载器往公共目录写文件需要这个 -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <uses-sdk android:minSdkVersion="21" android:targetSdkVersion="34" />
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="true"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true"
+        android:usesCleartextTraffic="false"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout|density|uiMode"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!--
+              第三方登录的回跳入口。
+
+              Google 不接受内嵌 WebView 里的 OAuth，所以授权那一步是丢给系统浏览器做的；
+              浏览器里登录成功后 Cookie 落在浏览器那边，对本应用的 WebView 没用。
+              服务端因此改成跳 zongyang://auth?code=<一次性码>，把应用唤回前台，
+              再由 MainActivity 用这个码在自己的 WebView 里换取 Cookie。
+
+              码是一次性的、3 分钟过期，而且换取时要出示 PKCE 的 verifier ——
+              即使别的应用抢注了同样的 scheme 截走了码，也换不走会话。
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="zongyang" android:host="auth" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          后台检查：每 15 分钟查一次未读消息和最新版本，有变化就发通知。
+          exported=false —— 只有系统的任务调度器会拉起它，别的应用碰不到。
+        -->
+        <service
+            android:name=".NotifyJobService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true"
+            android:enabled="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>
